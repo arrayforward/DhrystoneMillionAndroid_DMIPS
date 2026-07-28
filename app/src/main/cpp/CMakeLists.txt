@@ -9,6 +9,13 @@ add_library(dhrystone_benchmark SHARED
 
 target_include_directories(dhrystone_benchmark PRIVATE ${CMAKE_CURRENT_SOURCE_DIR})
 
+if(${ANDROID_ABI} STREQUAL "armeabi-v7a")
+    target_compile_options(dhrystone_benchmark PRIVATE
+        -mfpu=neon
+        -mfloat-abi=softfp
+    )
+endif()
+
 target_link_libraries(dhrystone_benchmark
     android
     log
