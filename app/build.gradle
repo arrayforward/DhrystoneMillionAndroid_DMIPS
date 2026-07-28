@@ -19,7 +19,7 @@ android {
 
         externalNativeBuild {
             cmake {
-                cFlags "-O2"
+                cFlags "-O2 -fno-lto -fno-inline"
                 cppFlags ""
                 arguments "-DANDROID_STL=c++_shared"
             }
