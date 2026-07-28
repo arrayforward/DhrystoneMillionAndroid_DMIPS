@@ -185,7 +185,7 @@ void dhrystone_global_free(void)
     if (Next_Ptr_Glob) { free(Next_Ptr_Glob); Next_Ptr_Glob = 0; }
 }
 
-void __attribute__((noinline)) dhrystone_run_one_iteration(void)
+void dhrystone_run_one_iteration(void)
 {
     One_Fifty Int_1_Loc, Int_2_Loc, Int_3_Loc;
     Str_30 Str_1_Loc, Str_2_Loc;
